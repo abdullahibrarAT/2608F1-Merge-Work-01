@@ -1,0 +1,255 @@
+/* ============================================
+   MAIRA IQBAL — PERSONAL PORTFOLIO
+   Theme: Lavender + Peach + Butter Yellow
+   Responsive | Animated | Professional
+============================================ */
+
+/* ROOT COLORS */
+:root {
+  --bg-primary: #F6F2FF;
+  --bg-secondary: #EEE8FF;
+  --bg-card: #FFFFFF;
+
+  --accent: #8067D8;
+  --accent-hover: #684FC0;
+  --accent-soft: rgba(128, 103, 216, 0.13);
+
+  --peach: #FF8066;
+  --yellow: #FFD978;
+  --mint: #B9E8D5;
+
+  --text-main: #302747;
+  --text-muted: #766C8B;
+
+  --border-subtle: rgba(91, 72, 145, 0.14);
+  --shadow-card: 0 18px 40px rgba(65, 48, 112, 0.10);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* RESET */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+
+
+/* ============================================
+   HERO SECTION
+============================================ */
+
+.hero {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  padding: 64px 0 80px;
+
+  background:
+    radial-gradient(
+      circle at 5% 5%,
+      rgba(255, 128, 102, 0.20),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 5% 5%,
+      rgba(255, 217, 120, 0.30),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #F6F2FF,
+      #EEE8FF,
+      #FFF1E9
+    );
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hello-badge-wrap {
+  margin-bottom: 18px;
+}
+
+.hello-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #8067D8, #A18AEF);
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 8px 20px;
+  border-radius: 14px 14px 14px 3px;
+  box-shadow: 0 8px 20px rgba(128, 103, 216, 0.22);
+  transition: transform var(--transition);
+}
+
+.hello-badge:hover {
+  transform: scale(1.06);
+}
+
+.hero-name {
+  font-size: clamp(2.5rem, 5vw, 3.85rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+  color: var(--text-main);
+}
+
+.hero-role {
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 28px;
+}
+
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.contact-list svg {
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.contact-list a:hover {
+  color: var(--accent);
+}
+
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.social-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  background: #FFFFFF;
+  border: 1px solid #E4DBFA;
+  transition: all var(--transition);
+}
+
+.social-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.social-icon:hover {
+  color: #FFFFFF;
+  background: var(--accent);
+  transform: translateY(-4px);
+}
+
+/* ============================================
+   PROFILE IMAGE
+============================================ */
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.portrait-outer-ring {
+  padding: 22px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #FFD978,
+    #FF8066,
+    #8067D8
+  );
+  border: 0;
+  box-shadow:
+    0 20px 55px rgba(128, 103, 216, 0.20),
+    0 0 0 12px rgba(255, 255, 255, 0.65);
+}
+
+.portrait-frame {
+  width: clamp(260px, 32vw, 350px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid #FFFFFF;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform var(--transition);
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.06);
+}
